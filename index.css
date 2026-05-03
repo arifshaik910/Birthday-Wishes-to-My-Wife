@@ -12,7 +12,16 @@ video{
     transform: translateY(-50%);
 }
 
-.text{
+.text1{
+    width: 60%;
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+}
+
+.text2{
     width: 60%;
     position: absolute;
     top: 50%;
@@ -21,10 +30,19 @@ video{
     display: flex;
 }
 
-.text span{
+.text3{
+    width: 60%;
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+}
+
+.text1 span, .text2 span, .text3 span{
     color: #f4f7ab;
     text-align: center;
-    font-size: 9vw;
+    font-size: 8vw;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     transition: 1s;
     -webkit-transition: 1s;
@@ -32,13 +50,29 @@ video{
     animation: anime 2.5s linear forwards;
     opacity: 0;
     filter: blur(13px);
-    background-image: url(snehavi.jpg);
+    background-image: url(baby-1.jpeg);
+    /* background-image: url(angel.jpg); */
     background-size: cover;
     background-repeat: no-repeat;
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
 }
+
+.bubbles img{
+    width: 50px;
+    animation: bubble 7s linear infinite;
+}
+
+.bubbles{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    bottom: -70px;
+}
+
 
 @keyframes anime{
     100%{
@@ -137,9 +171,63 @@ span:nth-child(15){
     -moz-animation-delay: 3.2s;
 }
 
-span:nth-child(15){
+span:nth-child(16){
     animation-delay: 3.5s;
     -webkit-animation-delay: 3.5s;
     -moz-animation-delay: 3.5s;
+}
+
+span:nth-child(17){
+    animation-delay: 3.8s;
+    -webkit-animation-delay: 3.8s;
+    -moz-animation-delay: 3.8s;
+}
+
+span:nth-child(18){
+    animation-delay: 4.1s;
+    -webkit-animation-delay: 4.1s;
+    -moz-animation-delay: 4.1s;
+}
+
+span:nth-child(19){
+    animation-delay: 4.4s;
+    -webkit-animation-delay: 4.4s;
+    -moz-animation-delay: 4.4s;
+}
+
+span:nth-child(20){
+    animation-delay: 4.7s;
+    -webkit-animation-delay: 4.7s;
+    -moz-animation-delay: 4.7s;
+}
+
+span:nth-child(21){
+    animation-delay: 4.9s;
+    -webkit-animation-delay: 4.9s;
+    -moz-animation-delay: 4.9s;
+}
+
+span:nth-child(22){
+    animation-delay: 4.7s;
+    -webkit-animation-delay: 4.7s;
+    -moz-animation-delay: 4.7s;
+}
+
+span:nth-child(23){
+    animation-delay: 4.4s;
+    -webkit-animation-delay: 4.4s;
+    -moz-animation-delay: 4.4s;
+}
+
+span:nth-child(24){
+    animation-delay: 4.1s;
+    -webkit-animation-delay: 4.1s;
+    -moz-animation-delay: 4.1s;
+}
+
+span:nth-child(25){
+    animation-delay: 3.8s;
+    -webkit-animation-delay: 3.8s;
+    -moz-animation-delay: 3.8s;
 }
 
